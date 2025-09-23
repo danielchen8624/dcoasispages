@@ -1,23 +1,17 @@
-# Privacy Policy
+# DCOasis Legal & Support
 
-This Privacy Policy explains how we collect, use, and protect your information when you use the DCOasis app.
+Welcome to the DCOasis info pages. Here you’ll find our policies and support resources.
 
-## 1. Information We Collect
-- Name, email, and other details you provide when creating an account.
-- Data related to tasks, projects, and usage activity.
+---
 
-## 2. How We Use Your Information
-- To provide and improve app functionality.
-- To communicate with you about updates and support.
-- To ensure the security and reliability of our services.
+## 📄 Documents
 
-## 3. Data Storage
-- Your data is securely stored using Firebase (Google Cloud).
-- We do not sell or share your data with third parties for marketing.
+- [Privacy Policy](./privacy.md)  
+- [Terms of Use](./terms.md)  
+- [Support](./support.md)  
 
-## 4. Your Rights
-- You can request deletion of your account and data by contacting us.
-- You may access or update your information in your profile at any time.
+---
 
-## 5. Contact
-If you have questions, please contact us at [dcoasismanagement@gmail.com](mailto:dcoasismanagement@gmail.com).
+## ℹ️ About DCOasis
+DCOasis helps property managers schedule, assign, and track housekeeping & maintenance tasks in real time.  
+If you have any questions, please reach out to us at [dcoasismanagement@gmail.com](mailto:dcoasismanagement@gmail.com).
